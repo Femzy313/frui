@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" /> 
+
+    <title>ELIM</title>
+</head>
+<body>
+    <nav>
+        <div class="logo-container">
+            <b>ELIM</b>
+        </div>
+        <div class="hanburger">
+            <img src="icon-hamburger (2).svg" alt="">
+        </div>
+        <div class="links-container">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#product">Products</a>
+            <a href="#health">Health Benefits</a>
+        </div>
+    </nav>
+  <!--Nav End-->
+    
+  <!--HOME PAGE START-->
+  <section id="home">
+   <div class="image-container" id="image-container">
+    <img src="047c28b2789a9e99faed4601a7734599.jpg" alt="">
+   </div>
+    <div class="text-container">
+    <h1>Welcome to Elim Dried Date(Dabino) <br>where nature's sweetness meets wellness in every pack.</h1>
+    <p>Explore our products, recipes, and learn about the amazing world of dates.</p>
+   </div>
+  </section>
+  <!--Home page End-->
+
+
+  <!--About us page Start-->
+  <section id="about">
+    <p>
+        At Elim Dried Date (Dabino), we believe that true sweetness comes from nature. Our mission is to provide fresh, hygienically packaged date fruits that nourish the body, satisfy cravings, and promote a healthier lifestyle.
+    </p>
+    <p>
+        Founded by a Physiology graduate, Elim Dabino is built on both passion and science. With a deep understanding of how nutrition fuels the body, we are committed to offering date products that are not only delicious but also beneficial to health rich in natural energy, fiber, and essential minerals.
+    </p>
+    <p>
+        Starting small with a simple vision, we aim to grow into a trusted household name, delivering premium quality dates for families, fitness enthusiasts, and anyone seeking a healthier alternative to processed sugar.
+    </p>
+    <h4>✨ At Elim, every pack of dates is a promise of freshness, quality, and care.</h4>
+    <button id="learn-more" onclick="openWhatsapp()">Learn More</button>
+  </section>
+  <!--About us page End-->
+
+  <!--PRODUCT PAGE START-->
+  <section id="product">
+    <div class="product-container">
+        <img src="date fruit1.jpg" alt="">
+        <img src="791d1ff4779d7d7a171bb64029960d12.jpg" alt="">
+        <img src="date fruit2.jpg" alt="">
+        </div>
+    </div>
+    
+    <form  id="userForm" >
+        <h1>1kg of Date @ 23,500 + Free Delivery</h1>
+        <label for="">Name:</label> <br>
+        <input type="text" name="user_name" required style="font-size: 18px;"> <br>
+
+        <label for="">Phone Number:</label> <br>
+        <input type="number" name="user_number" required class="no" style="font-size: 18px;"> <br>
+
+        <label for="">How many do you need:</label> <br>
+        <input type="number" name="user_quantity" required class="no" style="font-size: 18px;"> <br>
+
+        <label for="">Address</label> <br>
+        <textarea name="user_address" id="" required style="font-size: 18px;"></textarea> <br>
+
+        <label for="">State</label> <br>
+        <input type="text" name="user_state" required style="font-size: 18px;"> <br>
+        <button>Submit</button>
+    </form>
+  </section>
+  <!--PRODUCT PAGE End-->
+
+  <!--Health Benefit Start-->
+  <section id="health">
+  <h1>Why Choose Elim Dried Date (Dabino)?</h1>
+  <p>Dates are more than just a sweet treat they’re nature’s powerhouse for health and wellness. Every bite is packed with nutrients your body needs.</p>
+
+  <h1>
+✅ Key Health Benefits:</h1>
+<p>Natural Energy Boost – Rich in natural sugars (glucose, fructose, sucrose), dates provide quick energy for your body.</p>
+<p>Digestive Support – High in dietary fiber, they promote healthy digestion and prevent constipation.</p>
+<p>Heart & Nerve Health – Contain potassium and magnesium, essential for proper heart rhythm and nerve function.</p>
+<p>Bone Strength – A source of calcium and phosphorus that supports strong, healthy bones.
+</p>
+<p>Antioxidant Protection – Packed with antioxidants that help the body fight against free radicals and inflammation.</p>
+<h1>✨ At Elim Dabino, we bring you these benefits in their purest form fresh, natural, and hygienically packaged.</h1>
+</section>
+  <!--Health Benefit End-->
+  <!--Footer Start-->
+  <footer id="footer">
+   <div class="name-social-media">
+    <b>ELIM</b>
+    <div class="social-media">
+        <i class="fa-brands fa-facebook" onclick="openfacebook()" id="fa-facebook"></i>
+        <i class="fa-brands fa-whatsapp" onclick="openWhatsapp()" id="fa-whatsapp"></i> 
+    </div>
+   </div>
+    <div class="foooter-links-container">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#product">Products</a>
+            <a href="#health">Health Benefits</a>
+        </div>
+  </footer>
+  <!--Footer End-->
+
+<!--
+  <script type="text/Javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js"></script> -->
+  <script type="text/Javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  
+
+
+  <script src="script.js"></script>
+</body>
+</html>
